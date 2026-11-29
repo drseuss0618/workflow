@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:21:05.238Z",
+  "updatedAt": "2026-11-29T17:25:17.506Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -1916,7 +1916,7 @@
     },
     {
       "name": "Tua Tagovailoa",
-      "team": "ATL",
+      "team": "",
       "pos": "QB",
       "adp": "451.0",
       "tier": 1
@@ -2798,7 +2798,7 @@
     },
     {
       "name": "Jaleel McLaughlin",
-      "team": "CLE",
+      "team": "",
       "pos": "RB",
       "adp": "646.8",
       "tier": 1
@@ -3371,13 +3371,6 @@
       "tier": 1
     },
     {
-      "name": "Matthew Wright",
-      "team": "",
-      "pos": "K",
-      "adp": "789.7",
-      "tier": 1
-    },
-    {
       "name": "Xavier Legette",
       "team": "CAR",
       "pos": "WR",
@@ -3435,7 +3428,7 @@
     },
     {
       "name": "Marquez Valdes-Scantling",
-      "team": "PIT",
+      "team": "",
       "pos": "WR",
       "adp": "808.4",
       "tier": 1
@@ -4366,7 +4359,7 @@
     },
     {
       "name": "Cody White",
-      "team": "LV",
+      "team": "",
       "pos": "WR",
       "adp": "1058.6",
       "tier": 1
@@ -4429,7 +4422,7 @@
     },
     {
       "name": "Isaiah Hodgins",
-      "team": "",
+      "team": "PIT",
       "pos": "WR",
       "adp": "1075.7",
       "tier": 1
@@ -5143,7 +5136,7 @@
     },
     {
       "name": "Cody Schrader",
-      "team": "DEN",
+      "team": "",
       "pos": "RB",
       "adp": "1361.6",
       "tier": 9
@@ -6004,7 +5997,7 @@
     },
     {
       "name": "Jason Brownlee",
-      "team": "TEN",
+      "team": "",
       "pos": "WR",
       "adp": "1691.8",
       "tier": 14
