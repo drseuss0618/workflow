@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T21:56:40.451Z",
+  "updatedAt": "2026-12-02T06:31:23.644Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -998,16 +998,16 @@
       "tier": 1
     },
     {
-      "name": "Nick Chubb",
-      "team": "",
-      "pos": "RB",
+      "name": "Jalen Coker",
+      "team": "CAR",
+      "pos": "WR",
       "adp": "236.6",
       "tier": 1
     },
     {
-      "name": "Jalen Coker",
-      "team": "CAR",
-      "pos": "WR",
+      "name": "Nick Chubb",
+      "team": "",
+      "pos": "RB",
       "adp": "236.6",
       "tier": 1
     },
@@ -1111,7 +1111,7 @@
     },
     {
       "name": "Jauan Jennings",
-      "team": "MIN",
+      "team": "",
       "pos": "WR",
       "adp": "262.1",
       "tier": 1
@@ -1720,7 +1720,7 @@
     },
     {
       "name": "Jaydon Blue",
-      "team": "PHI",
+      "team": "",
       "pos": "RB",
       "adp": "406.8",
       "tier": 1
@@ -2798,7 +2798,7 @@
     },
     {
       "name": "Jaleel McLaughlin",
-      "team": "",
+      "team": "LAC",
       "pos": "RB",
       "adp": "646.8",
       "tier": 1
@@ -2938,7 +2938,7 @@
     },
     {
       "name": "LaJohntay Wester",
-      "team": "",
+      "team": "NYG",
       "pos": "WR",
       "adp": "679.1",
       "tier": 1
@@ -3064,7 +3064,7 @@
     },
     {
       "name": "Ke'Shawn Williams",
-      "team": "CIN",
+      "team": "ARI",
       "pos": "WR",
       "adp": "714.8",
       "tier": 1
@@ -4359,7 +4359,7 @@
     },
     {
       "name": "Cody White",
-      "team": "",
+      "team": "MIN",
       "pos": "WR",
       "adp": "1058.6",
       "tier": 1
@@ -4457,7 +4457,7 @@
     },
     {
       "name": "Devin Duvernay",
-      "team": "ARI",
+      "team": "",
       "pos": "WR",
       "adp": "1084.2",
       "tier": 1
@@ -4576,7 +4576,7 @@
     },
     {
       "name": "Josiah Deguara",
-      "team": "",
+      "team": "SF",
       "pos": "TE",
       "adp": "1118.2",
       "tier": 1
@@ -4611,7 +4611,7 @@
     },
     {
       "name": "Elijah Mitchell",
-      "team": "PHI",
+      "team": "",
       "pos": "RB",
       "adp": "1131.8",
       "tier": 2
@@ -4751,7 +4751,7 @@
     },
     {
       "name": "AJ Dillon",
-      "team": "CAR",
+      "team": "",
       "pos": "RB",
       "adp": "1194.8",
       "tier": 4
@@ -5136,7 +5136,7 @@
     },
     {
       "name": "Cody Schrader",
-      "team": "",
+      "team": "DEN",
       "pos": "RB",
       "adp": "1361.6",
       "tier": 9
