@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:38:29.844Z",
+  "updatedAt": "2026-12-07T22:28:19.381Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -544,7 +544,7 @@
     },
     {
       "name": "J.K. Dobbins",
-      "team": "",
+      "team": "JAX",
       "pos": "RB",
       "adp": "129.4",
       "tier": 1
@@ -1720,7 +1720,7 @@
     },
     {
       "name": "Jaydon Blue",
-      "team": "PHI",
+      "team": "",
       "pos": "RB",
       "adp": "406.8",
       "tier": 1
@@ -4457,7 +4457,7 @@
     },
     {
       "name": "Devin Duvernay",
-      "team": "",
+      "team": "BAL",
       "pos": "WR",
       "adp": "1084.2",
       "tier": 1
