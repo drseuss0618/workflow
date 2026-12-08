@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:28:19.381Z",
+  "updatedAt": "2026-12-08T21:07:50.446Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -3309,7 +3309,7 @@
     },
     {
       "name": "Stone Smartt",
-      "team": "",
+      "team": "NO",
       "pos": "TE",
       "adp": "772.7",
       "tier": 1
@@ -4828,7 +4828,7 @@
     },
     {
       "name": "Brandon Allen",
-      "team": "",
+      "team": "NE",
       "pos": "QB",
       "adp": "1237.4",
       "tier": 6
