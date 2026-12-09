@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:07:50.446Z",
+  "updatedAt": "2026-12-09T23:52:35.290Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -2700,7 +2700,7 @@
     },
     {
       "name": "Justin Shorter",
-      "team": "PHI",
+      "team": "",
       "pos": "WR",
       "adp": "624.6",
       "tier": 1
@@ -4079,7 +4079,7 @@
     },
     {
       "name": "Nick Westbrook-Ikhine",
-      "team": "IND",
+      "team": "",
       "pos": "WR",
       "adp": "976.9",
       "tier": 1
@@ -4380,7 +4380,7 @@
     },
     {
       "name": "Ihmir Smith-Marsette",
-      "team": "",
+      "team": "BAL",
       "pos": "WR",
       "adp": "1063.8",
       "tier": 1
@@ -5150,7 +5150,7 @@
     },
     {
       "name": "Carson Steele",
-      "team": "",
+      "team": "PHI",
       "pos": "RB",
       "adp": "1365.0",
       "tier": 9
