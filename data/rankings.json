@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:52:35.290Z",
+  "updatedAt": "2026-12-11T02:18:30.803Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -4079,7 +4079,7 @@
     },
     {
       "name": "Nick Westbrook-Ikhine",
-      "team": "",
+      "team": "IND",
       "pos": "WR",
       "adp": "976.9",
       "tier": 1
@@ -4632,7 +4632,7 @@
     },
     {
       "name": "Lil'Jordan Humphrey",
-      "team": "DEN",
+      "team": "",
       "pos": "WR",
       "adp": "1138.6",
       "tier": 2
