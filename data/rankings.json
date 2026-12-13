@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:08:12.043Z",
+  "updatedAt": "2026-12-13T00:51:48.961Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -4632,7 +4632,7 @@
     },
     {
       "name": "Lil'Jordan Humphrey",
-      "team": "",
+      "team": "DEN",
       "pos": "WR",
       "adp": "1138.6",
       "tier": 2
@@ -5479,7 +5479,7 @@
     },
     {
       "name": "Theo Wease Jr.",
-      "team": "LAC",
+      "team": "",
       "pos": "WR",
       "adp": "1511.4",
       "tier": 12
