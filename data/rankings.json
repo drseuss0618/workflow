@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:06:22.067Z",
+  "updatedAt": "2026-12-16T04:05:54.894Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -2532,7 +2532,7 @@
     },
     {
       "name": "Ben Sauls",
-      "team": "",
+      "team": "NYG",
       "pos": "K",
       "adp": "587.2",
       "tier": 1
@@ -3204,7 +3204,7 @@
     },
     {
       "name": "Cedrick Wilson Jr.",
-      "team": "",
+      "team": "DET",
       "pos": "WR",
       "adp": "747.2",
       "tier": 1
@@ -4296,7 +4296,7 @@
     },
     {
       "name": "Pierre Strong Jr.",
-      "team": "GB",
+      "team": "",
       "pos": "RB",
       "adp": "1039.9",
       "tier": 1
@@ -4569,7 +4569,7 @@
     },
     {
       "name": "Jaret Patterson",
-      "team": "DEN",
+      "team": "",
       "pos": "RB",
       "adp": "1116.5",
       "tier": 1
@@ -5479,7 +5479,7 @@
     },
     {
       "name": "Theo Wease Jr.",
-      "team": "",
+      "team": "LAC",
       "pos": "WR",
       "adp": "1511.4",
       "tier": 12
@@ -5906,7 +5906,7 @@
     },
     {
       "name": "Jared Wayne",
-      "team": "MIA",
+      "team": "",
       "pos": "WR",
       "adp": "1656.0",
       "tier": 13
@@ -5997,7 +5997,7 @@
     },
     {
       "name": "Jason Brownlee",
-      "team": "",
+      "team": "LV",
       "pos": "WR",
       "adp": "1691.8",
       "tier": 14
