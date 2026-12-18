@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:36:11.864Z",
+  "updatedAt": "2026-12-18T15:35:40.688Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -1593,7 +1593,7 @@
       "tier": 1
     },
     {
-      "name": "Nicholas Singleton",
+      "name": "Nick Singleton",
       "team": "TEN",
       "pos": "RB",
       "adp": "376.1",
@@ -2798,7 +2798,7 @@
     },
     {
       "name": "Jaleel McLaughlin",
-      "team": "LAC",
+      "team": "",
       "pos": "RB",
       "adp": "646.8",
       "tier": 1
@@ -4296,7 +4296,7 @@
     },
     {
       "name": "Pierre Strong Jr.",
-      "team": "",
+      "team": "PIT",
       "pos": "RB",
       "adp": "1039.9",
       "tier": 1
