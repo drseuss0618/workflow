@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:35:40.688Z",
+  "updatedAt": "2026-12-19T14:51:41.892Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -2385,7 +2385,7 @@
     },
     {
       "name": "Riley Patterson",
-      "team": "BAL",
+      "team": "",
       "pos": "K",
       "adp": "556.6",
       "tier": 1
@@ -4211,16 +4211,16 @@
       "tier": 1
     },
     {
-      "name": "Keaontay Ingram",
+      "name": "DJ Turner",
       "team": "",
-      "pos": "RB",
+      "pos": "WR",
       "adp": "1016.1",
       "tier": 1
     },
     {
-      "name": "DJ Turner",
+      "name": "Keaontay Ingram",
       "team": "",
-      "pos": "WR",
+      "pos": "RB",
       "adp": "1016.1",
       "tier": 1
     },
@@ -5493,7 +5493,7 @@
     },
     {
       "name": "Beaux Collins",
-      "team": "ATL",
+      "team": "",
       "pos": "WR",
       "adp": "1514.8",
       "tier": 12
