@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:51:41.892Z",
+  "updatedAt": "2026-12-20T15:01:18.767Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -2798,7 +2798,7 @@
     },
     {
       "name": "Jaleel McLaughlin",
-      "team": "",
+      "team": "LAC",
       "pos": "RB",
       "adp": "646.8",
       "tier": 1
@@ -5381,7 +5381,7 @@
     },
     {
       "name": "Gage Larvadain",
-      "team": "BAL",
+      "team": "",
       "pos": "WR",
       "adp": "1472.2",
       "tier": 12
