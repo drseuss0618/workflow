@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:28:23.065Z",
+  "updatedAt": "2026-12-23T16:16:08.922Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -2924,7 +2924,7 @@
     },
     {
       "name": "Darius Slayton",
-      "team": "",
+      "team": "MIN",
       "pos": "WR",
       "adp": "675.7",
       "tier": 1
@@ -3428,7 +3428,7 @@
     },
     {
       "name": "Marquez Valdes-Scantling",
-      "team": "DAL",
+      "team": "",
       "pos": "WR",
       "adp": "808.4",
       "tier": 1
@@ -4282,7 +4282,7 @@
     },
     {
       "name": "Sincere McCormick",
-      "team": "SF",
+      "team": "",
       "pos": "RB",
       "adp": "1034.8",
       "tier": 1
@@ -5269,7 +5269,7 @@
     },
     {
       "name": "Eric Gray",
-      "team": "IND",
+      "team": "",
       "pos": "RB",
       "adp": "1424.6",
       "tier": 11
@@ -5381,7 +5381,7 @@
     },
     {
       "name": "Gage Larvadain",
-      "team": "",
+      "team": "BAL",
       "pos": "WR",
       "adp": "1472.2",
       "tier": 12
