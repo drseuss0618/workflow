@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:16:08.922Z",
+  "updatedAt": "2026-12-24T16:07:30.067Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -3505,7 +3505,7 @@
     },
     {
       "name": "Cooper Rush",
-      "team": "",
+      "team": "PIT",
       "pos": "QB",
       "adp": "828.9",
       "tier": 1
@@ -5402,7 +5402,7 @@
     },
     {
       "name": "Jack Westover",
-      "team": "WAS",
+      "team": "NE",
       "pos": "TE",
       "adp": "1482.4",
       "tier": 12
