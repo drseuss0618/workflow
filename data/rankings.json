@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:50:46.495Z",
+  "updatedAt": "2026-12-28T19:44:13.798Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -4904,16 +4904,16 @@
       "tier": 6
     },
     {
-      "name": "Ross Dwelley",
-      "team": "",
-      "pos": "TE",
+      "name": "Drew Allar",
+      "team": "PIT",
+      "pos": "QB",
       "adp": "1268.0",
       "tier": 6
     },
     {
-      "name": "Drew Allar",
-      "team": "PIT",
-      "pos": "QB",
+      "name": "Ross Dwelley",
+      "team": "",
+      "pos": "TE",
       "adp": "1268.0",
       "tier": 6
     },
