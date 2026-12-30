@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:56:22.323Z",
+  "updatedAt": "2026-12-30T19:31:31.021Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -4254,7 +4254,7 @@
     },
     {
       "name": "Adrian Martinez",
-      "team": "",
+      "team": "PHI",
       "pos": "QB",
       "adp": "1026.3",
       "tier": 1
@@ -4478,7 +4478,7 @@
     },
     {
       "name": "Jerome Ford",
-      "team": "ARI",
+      "team": "",
       "pos": "RB",
       "adp": "1089.3",
       "tier": 1
@@ -5234,7 +5234,7 @@
     },
     {
       "name": "Carlos Washington Jr.",
-      "team": "",
+      "team": "MIA",
       "pos": "RB",
       "adp": "1402.4",
       "tier": 10
@@ -5493,7 +5493,7 @@
     },
     {
       "name": "Beaux Collins",
-      "team": "",
+      "team": "PHI",
       "pos": "WR",
       "adp": "1514.8",
       "tier": 12
@@ -5689,7 +5689,7 @@
     },
     {
       "name": "Justin Joly",
-      "team": "",
+      "team": "TEN",
       "pos": "TE",
       "adp": "1582.9",
       "tier": 13
