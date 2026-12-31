@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:31:31.021Z",
+  "updatedAt": "2026-12-31T16:57:51.837Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -2560,7 +2560,7 @@
     },
     {
       "name": "Mitch Tinsley",
-      "team": "CIN",
+      "team": "",
       "pos": "WR",
       "adp": "595.7",
       "tier": 1
@@ -5276,7 +5276,7 @@
     },
     {
       "name": "Trebor Peña",
-      "team": "JAX",
+      "team": "",
       "pos": "WR",
       "adp": "1429.7",
       "tier": 11
@@ -5465,7 +5465,7 @@
     },
     {
       "name": "Emmanuel Henderson Jr.",
-      "team": "SEA",
+      "team": "PHI",
       "pos": "WR",
       "adp": "1506.3",
       "tier": 12
