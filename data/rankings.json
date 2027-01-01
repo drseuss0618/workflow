@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:57:51.837Z",
+  "updatedAt": "2027-01-01T17:05:25.096Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -2560,7 +2560,7 @@
     },
     {
       "name": "Mitch Tinsley",
-      "team": "",
+      "team": "CIN",
       "pos": "WR",
       "adp": "595.7",
       "tier": 1
@@ -2721,7 +2721,7 @@
     },
     {
       "name": "Zack Kuntz",
-      "team": "",
+      "team": "DAL",
       "pos": "TE",
       "adp": "628.0",
       "tier": 1
@@ -3106,7 +3106,7 @@
     },
     {
       "name": "Carson Wentz",
-      "team": "MIN",
+      "team": "",
       "pos": "QB",
       "adp": "725.1",
       "tier": 1
@@ -4785,7 +4785,7 @@
       "tier": 5
     },
     {
-      "name": "Mecole Hardman Jr.",
+      "name": "Mecole Hardman",
       "team": "IND",
       "pos": "WR",
       "adp": "1210.1",
