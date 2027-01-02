@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:05:25.096Z",
+  "updatedAt": "2027-01-02T15:58:03.467Z",
   "season": "2026",
   "tierLabels": [
     "Elite Anchors",
@@ -3106,7 +3106,7 @@
     },
     {
       "name": "Carson Wentz",
-      "team": "",
+      "team": "NYG",
       "pos": "QB",
       "adp": "725.1",
       "tier": 1
@@ -5276,7 +5276,7 @@
     },
     {
       "name": "Trebor Peña",
-      "team": "",
+      "team": "KC",
       "pos": "WR",
       "adp": "1429.7",
       "tier": 11
